@@ -1,0 +1,4 @@
+name: KeyArena
+version: '1.0-SNAPSHOT'
+main: me.Spacy.keyArena.KeyArena
+api-version: '1.21'
